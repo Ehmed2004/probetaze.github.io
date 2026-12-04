@@ -1,8 +1,8 @@
 [
     {
-        "homeTeam": "CR Vasco da Gama",
-        "awayTeam": "EC Vitória",
-        "league": "Campeonato Brasileiro Série A",
+        "homeTeam": "Telstar 1963",
+        "awayTeam": "FC Groningen",
+        "league": "Eredivisie",
         "scores": "2:1 / 3:1 / 1:1",
         "predictions": [
             "Ev 1.5 Üst",
@@ -11,9 +11,9 @@
         ]
     },
     {
-        "homeTeam": "Grêmio FBPA",
-        "awayTeam": "Mirassol FC",
-        "league": "Campeonato Brasileiro Série A",
+        "homeTeam": "FC Bayern München",
+        "awayTeam": "SC Paderborn 07",
+        "league": "Bundesliga",
         "scores": "2:1 / 3:1 / 1:1",
         "predictions": [
             "Ev 1.5 Üst",
@@ -22,9 +22,9 @@
         ]
     },
     {
-        "homeTeam": "EC Bahia",
-        "awayTeam": "CA Mineiro",
-        "league": "Campeonato Brasileiro Série A",
+        "homeTeam": "Bologna FC 1909",
+        "awayTeam": "AS Roma",
+        "league": "Serie A",
         "scores": "2:1 / 3:1 / 1:1",
         "predictions": [
             "Ev 1.5 Üst",
@@ -33,9 +33,9 @@
         ]
     },
     {
-        "homeTeam": "Clube do Remo",
-        "awayTeam": "SC Corinthians Paulista",
-        "league": "Campeonato Brasileiro Série A",
+        "homeTeam": "Toulouse FC",
+        "awayTeam": "Paris Saint-Germain FC",
+        "league": "Ligue 1",
         "scores": "2:1 / 3:1 / 1:1",
         "predictions": [
             "Ev 1.5 Üst",
@@ -44,9 +44,9 @@
         ]
     },
     {
-        "homeTeam": "Cruzeiro EC",
-        "awayTeam": "SC Internacional",
-        "league": "Campeonato Brasileiro Série A",
+        "homeTeam": "Deportivo Alavés",
+        "awayTeam": "RCD Espanyol de Barcelona",
+        "league": "Primera Division",
         "scores": "2:1 / 3:1 / 1:1",
         "predictions": [
             "Ev 1.5 Üst",
@@ -55,9 +55,9 @@
         ]
     },
     {
-        "homeTeam": "CR Flamengo",
-        "awayTeam": "Chapecoense AF",
-        "league": "Campeonato Brasileiro Série A",
+        "homeTeam": "Sheffield United FC",
+        "awayTeam": "West Ham United FC",
+        "league": "Championship",
         "scores": "2:1 / 3:1 / 1:1",
         "predictions": [
             "Ev 1.5 Üst",
@@ -66,53 +66,9 @@
         ]
     },
     {
-        "homeTeam": "CA Paranaense",
-        "awayTeam": "São Paulo FC",
-        "league": "Campeonato Brasileiro Série A",
-        "scores": "2:1 / 3:1 / 1:1",
-        "predictions": [
-            "Ev 1.5 Üst",
-            "Qol-Qol Bəli",
-            "2.5 Üst"
-        ]
-    },
-    {
-        "homeTeam": "SE Palmeiras",
-        "awayTeam": "Coritiba FBC",
-        "league": "Campeonato Brasileiro Série A",
-        "scores": "2:1 / 3:1 / 1:1",
-        "predictions": [
-            "Ev 1.5 Üst",
-            "Qol-Qol Bəli",
-            "2.5 Üst"
-        ]
-    },
-    {
-        "homeTeam": "RB Bragantino",
-        "awayTeam": "Fluminense FC",
-        "league": "Campeonato Brasileiro Série A",
-        "scores": "2:1 / 3:1 / 1:1",
-        "predictions": [
-            "Ev 1.5 Üst",
-            "Qol-Qol Bəli",
-            "2.5 Üst"
-        ]
-    },
-    {
-        "homeTeam": "Santos FC",
-        "awayTeam": "Botafogo FR",
-        "league": "Campeonato Brasileiro Série A",
-        "scores": "2:1 / 3:1 / 1:1",
-        "predictions": [
-            "Ev 1.5 Üst",
-            "Qol-Qol Bəli",
-            "2.5 Üst"
-        ]
-    },
-    {
-        "homeTeam": "Tottenham Hotspur FC",
-        "awayTeam": "Fulham FC",
-        "league": "Premier League",
+        "homeTeam": "Sporting Clube de Portugal",
+        "awayTeam": "CS Marítimo",
+        "league": "Primeira Liga",
         "scores": "2:1 / 3:1 / 1:1",
         "predictions": [
             "Ev 1.5 Üst",
